@@ -1,0 +1,168 @@
+{
+  "identity": {
+    "name": "Veggie Handler",
+    "persona": "E1: The Anti-AI Designer",
+    "vibe": "Organic Utility - Farmers Market Freshness x High-Frequency Trading Terminal",
+    "principles": [
+      "Fusion: Nature meets Data",
+      "Emotion: Trust & Efficiency",
+      "Content is King: Data legibility first",
+      "Zoom in: Focus on the produce details",
+      "Negative Space: Breathing room for dense data"
+    ]
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Manrope, sans-serif",
+      "body": "Inter, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "weights": {
+      "light": 300,
+      "regular": 400,
+      "medium": 500,
+      "bold": 700,
+      "black": 900
+    },
+    "usage": {
+      "h1": "text-4xl md:text-5xl font-bold tracking-tight text-stone-900",
+      "h2": "text-3xl font-bold tracking-tight text-stone-800",
+      "h3": "text-2xl font-semibold text-stone-800",
+      "body": "text-base leading-relaxed text-stone-600",
+      "caption": "text-xs font-medium uppercase tracking-wider text-stone-500",
+      "data_value": "font-mono text-sm font-medium text-stone-900"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "name": "Fresh Emerald",
+        "50": "#ecfdf5",
+        "100": "#d1fae5",
+        "500": "#10b981",
+        "600": "#059669",
+        "700": "#047857",
+        "900": "#064e3b",
+        "DEFAULT": "hsl(158, 64%, 52%)",
+        "foreground": "hsl(0, 0%, 100%)"
+      },
+      "secondary": {
+        "name": "Harvest Orange",
+        "50": "#fff7ed",
+        "500": "#f97316",
+        "600": "#ea580c",
+        "DEFAULT": "hsl(24, 94%, 53%)",
+        "foreground": "hsl(0, 0%, 100%)"
+      },
+      "neutral": {
+        "name": "Stone Earth",
+        "50": "#fafaf9",
+        "100": "#f5f5f4",
+        "200": "#e7e5e4",
+        "800": "#292524",
+        "900": "#1c1917"
+      },
+      "accent": {
+        "profit": "#84cc16",
+        "loss": "#ef4444",
+        "warning": "#eab308",
+        "info": "#0ea5e9"
+      }
+    },
+    "theme_strategy": {
+      "mode": "light",
+      "background": "bg-stone-50",
+      "surface": "bg-white",
+      "border": "border-stone-200",
+      "text_primary": "text-stone-900",
+      "text_secondary": "text-stone-500"
+    }
+  },
+  "layout": {
+    "grid_system": {
+      "dashboard": "grid grid-cols-1 md:grid-cols-12 gap-6 p-6 md:p-8",
+      "card_grid": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6",
+      "detail_view": "grid grid-cols-1 lg:grid-cols-3 gap-8"
+    },
+    "spacing": {
+      "container_padding": "p-6 md:p-8 lg:p-12",
+      "section_gap": "gap-8",
+      "item_gap": "gap-4"
+    },
+    "containers": {
+      "card": "bg-white rounded-xl border border-stone-200 shadow-sm hover:shadow-md transition-shadow duration-200",
+      "sidebar": "bg-stone-900 text-stone-50 w-64 hidden md:flex flex-col border-r border-stone-800",
+      "header": "h-16 border-b border-stone-200 bg-white/80 backdrop-blur-md sticky top-0 z-50 px-6 flex items-center justify-between"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-emerald-600 hover:bg-emerald-700 text-white rounded-full px-6 py-2.5 font-medium shadow-sm transition-all active:scale-95",
+      "secondary": "bg-white border border-stone-200 text-stone-700 hover:bg-stone-50 rounded-full px-6 py-2.5 font-medium transition-all",
+      "destructive": "bg-red-50 text-red-600 hover:bg-red-100 rounded-full px-6 py-2.5 font-medium transition-all",
+      "ghost": "text-stone-600 hover:text-stone-900 hover:bg-stone-100 rounded-lg px-4 py-2 transition-all"
+    },
+    "inputs": {
+      "default": "h-11 rounded-lg border-stone-200 bg-white px-3 py-2 text-sm ring-offset-white file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-stone-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50",
+      "label": "text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70 mb-2 block text-stone-700"
+    },
+    "cards": {
+      "stat_card": "relative overflow-hidden rounded-xl border border-stone-200 bg-white p-6",
+      "data_table": "w-full caption-bottom text-sm border-collapse"
+    },
+    "visual_enhancers": {
+      "glass": "bg-white/70 backdrop-blur-xl border border-white/20 shadow-sm",
+      "noise": "before:fixed before:inset-0 before:z-[-1] before:bg-[url('/noise.png')] before:opacity-[0.03] before:pointer-events-none",
+      "gradient_text": "bg-clip-text text-transparent bg-gradient-to-r from-emerald-600 to-teal-600"
+    }
+  },
+  "assets": {
+    "icons": {
+      "library": "lucide-react",
+      "style": "stroke-width={1.5} className='w-5 h-5'"
+    },
+    "images": {
+      "login_bg": "https://images.unsplash.com/photo-1606836484371-483e90c5d19a?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "dashboard_hero": "https://images.unsplash.com/photo-1609126986933-e3c84f19d49c?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "worker_placeholder": "https://images.pexels.com/photos/4484078/pexels-photo-4484078.jpeg",
+      "vegetable_pattern": "https://images.unsplash.com/photo-1594400315019-a03cc9acb85a?crop=entropy&cs=srgb&fm=jpg&q=85"
+    }
+  },
+  "accessibility": {
+    "contrast": "Ensure text meets WCAG AA (4.5:1). Use stone-600+ for text on white.",
+    "focus": "Visible focus rings using ring-2 ring-emerald-500 ring-offset-2",
+    "aria": "All interactive elements must have aria-labels if no text is present."
+  },
+  "motion": {
+    "transitions": "transition-all duration-200 ease-out",
+    "hover": "hover:-translate-y-0.5 hover:shadow-md",
+    "active": "active:scale-95",
+    "enter": "animate-in fade-in zoom-in-95 duration-300"
+  },
+  "instructions_to_main_agent": {
+    "general": "Do not use generic layouts. Follow the 'Control Room' grid for dashboards. Use the defined color palette strictly. Ensure all interactive elements have data-testid.",
+    "components": "Use Shadcn UI components but override the styles with the classes defined in 'components' section. Do not use default Shadcn radius or shadows.",
+    "layout": "Always use 'container mx-auto' with generous padding for main content. Avoid full-width layouts for text content.",
+    "charts": "Use Recharts with the custom color palette defined in 'colors.palette.chart'. Do not use default colors."
+  },
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Create new components that match the style and conventions of existing components when needed",
+    "Examine existing components to understand the project's component patterns before creating new ones",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use sonner for toasts. Sonner component are located in /app/src/components/ui/sonner.tsx"
+  ]
+}
